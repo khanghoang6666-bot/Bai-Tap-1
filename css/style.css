@@ -1,0 +1,253 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+}
+
+#container {
+    width: 960px;
+    margin: 0 auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.clear {
+    clear: both;
+}
+
+#header {
+    height: 110px;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    width: 140px;
+    float: left;
+}
+
+.logo img {
+    width: 100%;
+    height: auto;
+}
+
+.nav {
+    width: 780px;
+    float: right;
+    margin-top: 50px;
+}
+
+.nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-align: right;
+}
+
+.nav ul li {
+    display: inline-block;
+}
+
+.nav ul li a {
+    display: block;
+    padding: 0 15px 5px;
+    text-decoration: none;
+    font-family: Tahoma, Geneva, sans-serif;
+    font-size: 18px;
+    color: #889297;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+.nav ul li a:hover {
+    color: #d23434;
+    border-bottom: 3px solid #626b70;
+}
+
+.nav ul li a:active {
+    color: #03F;
+    border-bottom: 3px solid #09F;
+}
+
+#slider {
+    width: 940px;
+    margin: 10px;
+}
+
+#slider img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+#main {
+    padding: 10px;
+}
+
+#aside {
+    width: 220px;
+    float: left;
+}
+
+.aside-item {
+    margin-bottom: 20px;
+}
+
+#aside h2 {
+    color: #596267;
+    font-size: 24px;
+    border-bottom: 3px solid #dce1e3;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+#aside ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+#aside ul li a {
+    color: #596267;
+    text-decoration: none;
+    font-size: 16px;
+    border-bottom: 1px solid #dce1e3;
+    display: block;
+    line-height: 40px;
+    padding-left: 10px;
+    transition: background-color 0.3s;
+}
+
+#aside ul li a:hover {
+    background-color: #f9f9f9;
+}
+
+#content {
+    width: 700px;
+    float: right;
+}
+
+.san_pham,
+.sp_cao_cap {
+    width: 216px;
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    background-color: #fff;
+    border: 1px solid #eee;
+}
+
+.san_pham img,
+.sp_cao_cap img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.san_pham h3,
+.sp_cao_cap h3 {
+    padding: 0 10px;
+    font-family: Tahoma, Geneva, sans-serif;
+    font-size: 15px;
+}
+
+.san_pham p,
+.sp_cao_cap p {
+    padding: 0 10px 10px;
+    color: #787a7b;
+    font-size: 12px;
+    font-family: Tahoma, Geneva, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.san_pham.end_row,
+.sp_cao_cap.end_row {
+    margin-right: 0;
+}
+
+.mau_thiet_ke_moi {
+    margin-top: 10px;
+}
+
+.san_pham h3 {
+    color: #303131;
+}
+
+.noi_that_cao_cap {
+    margin-top: 20px;
+}
+
+.sp_cao_cap h3 {
+    color: #d23434;
+}
+
+.sp_cao_cap p span {
+    font-weight: bold;
+    color: #b12929;
+}
+
+.sp_cao_cap a.btn-chitiet {
+    display: block;
+    width: 80px;
+    margin: 0 10px 10px auto;
+    text-decoration: none;
+    color: #fff;
+    background-color: #d23434;
+    text-align: center;
+    line-height: 30px;
+    border-radius: 3px;
+    transition: background-color 0.3s;
+}
+
+.sp_cao_cap a.btn-chitiet:hover {
+    background-color: #b12929;
+}
+
+/* --- Footer Styles --- */
+#footer {
+    width: 940px;
+    margin: 10px;
+    padding: 20px 0;
+    background-color: #333637;
+    color: #fff;
+}
+
+.dia_chi {
+    width: 700px;
+    float: left;
+    padding-left: 20px;
+}
+
+.dia_chi p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    font-family: Tahoma, Geneva, sans-serif;
+}
+
+.social-icons {
+    width: 200px;
+    float: right;
+    text-align: right;
+    padding-right: 20px;
+}
+
+.icon {
+    display: inline-block;
+    width: 50px;
+    margin-left: 10px;
+}
+
+.icon img {
+    width: 100%;
+    height: auto;
+}
+
+.copyright {
+    clear: both;
+    text-align: center;
+    padding-top: 20px;
+    font-size: 12px;
+    color: #aaa;
+}
